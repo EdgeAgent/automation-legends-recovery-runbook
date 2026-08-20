@@ -1,0 +1,10 @@
+{
+  "run_identifier": "run-184",
+  "input_version": "issues-2026-08-20.json",
+  "run_state": "paused after tool timeout",
+  "evidence_location": "artifacts/run-184/trace.json",
+  "last_completed_step": "Validated two of three records.",
+  "blocker": "Storage tool exceeded its timeout.",
+  "safe_next_action": "Confirm the storage token and inspect the trace before retrying only the final record.",
+  "rollback_or_discard_path": "Discard the incomplete export and restart from the saved input version if the trace cannot be verified."
+}
